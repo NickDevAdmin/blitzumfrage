@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import Link from "next/link";
 import { getSupabase } from "../lib/supabase";
 
 const ANSWERS = ["Deployment", "Datenbank"];
@@ -89,6 +90,10 @@ export default function Home() {
       <button className="secondary" onClick={loadCounts} disabled={loading}>
         {loading ? "Lädt …" : "Ergebnis neu laden"}
       </button>
+
+      <Link href="/ski" className="lazy">
+        😴 Keine Lust mehr
+      </Link>
     </main>
   );
 }
